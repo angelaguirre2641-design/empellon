@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserva - EMPELLON</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="reservation-page">
+  <header class="hero-header reservation-hero">
+    <nav class="hero-nav container">
+      <button class="nav-toggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="brand">EMPELLON</div>
+      <div class="nav-actions">
+        <a href="reservas.html" class="btn btn-secondary">RESERVA</a>
+        <a href="cartas.html" class="btn btn-secondary">Menu</a>
+      </div>
+    </nav>
+
+    <div class="hero-content container">
+      <h1>Reserva tu Mesa</h1>
+      <p class="hero-copy reservation-copy">Elige tu restaurante favorito y disfruta de una experiencia única</p>
+      <button class="btn btn-primary" id="openMexBtn">Contenido Mexicano</button>
+      <div class="reservation-hero-media">
+        <img
+          src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1200&q=80"
+          alt="Plato de comida mexicana"
+        />
+      </div>
+      <p class="reservation-step"> Selecciona tu Restaurante</p>
+    </div>
+  </header>
+
+  <section class="reservation-section container">
+    <div class="restaurant-grid">
+      <article class="restaurant-card" style="background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80');">
+        <p class="restaurant-label">Surco</p>
+      </article>
+      <article class="restaurant-card" style="background-image: url('https://i.pinimg.com/1200x/c1/5a/4d/c15a4d02df4108879db4406add4c3216.jpg');">
+        <p class="restaurant-label">Miraflores</p>
+      </article>
+      <article class="restaurant-card" style="background-image: url('https://i.pinimg.com/736x/d2/53/f3/d253f38a7ddc4d5147926920830fc312.jpg');">
+        <p class="restaurant-label">San Borja</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="reservation-form-section container">
+    <div class="form-title"> Elige Fecha</div>
+    
+    <div class="reservation-form-grid">
+      <div class="calendar-section">
+        <div class="calendar-header">
+          <div>lu</div>
+          <div>ma</div>
+          <div>mi</div>
+          <div>ju</div>
+          <div>vi</div>
+          <div>sá</div>
+          <div>do</div>
+        </div>
+        <div class="calendar-body">
+          <div class="calendar-day empty">30</div>
+          <div class="calendar-day empty">31</div>
+          <div class="calendar-day">1</div>
+          <div class="calendar-day">2</div>
+          <div class="calendar-day">3</div>
+          <div class="calendar-day">4</div>
+          <div class="calendar-day">5</div>
+          <div class="calendar-day">6</div>
+          <div class="calendar-day">7</div>
+          <div class="calendar-day">8</div>
+          <div class="calendar-day">9</div>
+          <div class="calendar-day">10</div>
+          <div class="calendar-day">11</div>
+          <div class="calendar-day active">12</div>
+          <div class="calendar-day">13</div>
+          <div class="calendar-day">14</div>
+          <div class="calendar-day">15</div>
+          <div class="calendar-day">16</div>
+          <div class="calendar-day">17</div>
+          <div class="calendar-day">18</div>
+          <div class="calendar-day">19</div>
+          <div class="calendar-day">20</div>
+          <div class="calendar-day">21</div>
+          <div class="calendar-day">22</div>
+          <div class="calendar-day">23</div>
+          <div class="calendar-day">24</div>
+          <div class="calendar-day">25</div>
+          <div class="calendar-day">26</div>
+          <div class="calendar-day">27</div>
+          <div class="calendar-day">28</div>
+          <div class="calendar-day">29</div>
+          <div class="calendar-day">30</div>
+          <div class="calendar-day">31</div>
+        </div>
+        <div class="calendar-pagination">
+          <span>1</span>
+        </div>
+      </div>
+
+      <div class="reservation-details">
+        <div class="detail-group">
+          <div class="detail-label">⏱ Hora de Reserva</div>
+          <div class="time-grid">
+            <button class="time-btn">12:00</button>
+            <button class="time-btn">12:30</button>
+            <button class="time-btn">13:00</button>
+            <button class="time-btn">13:30</button>
+            <button class="time-btn">14:00</button>
+            <button class="time-btn">14:30</button>
+            <button class="time-btn">15:00</button>
+            <button class="time-btn">19:00</button>
+            <button class="time-btn">19:30</button>
+            <button class="time-btn active-time">20:30</button>
+            <button class="time-btn">20:30</button>
+            <button class="time-btn">21:00</button>
+            <button class="time-btn">21:30</button>
+            <button class="time-btn">22:00</button>
+            <button class="time-btn">22:30</button>
+            <button class="time-btn">23:00</button>
+          </div>
+        </div>
+
+        <div class="detail-group">
+          <div class="detail-label">👥 Número de Comensales</div>
+          <select class="guests-select">
+            <option>2 personas</option>
+            <option>1 persona</option>
+            <option>3 personas</option>
+            <option>4 personas</option>
+            <option>5 personas</option>
+            <option>6 personas</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="user-data-section container">
+    <div class="form-title"> Tus Datos</div>
+    
+    <form class="user-data-form">
+      <div class="form-field">
+        <label>Nombre completo</label>
+        <input type="text" placeholder="Juan pedro sanchez" />
+      </div>
+
+      <div class="form-field">
+        <label>Correo electrónico</label>
+        <input type="email" placeholder="Juansanchez05@gmail.com" />
+      </div>
+
+      <div class="form-field">
+        <label>Telefono</label>
+        <input type="tel" placeholder="987436572893" />
+      </div>
+    </form>
+
+    <button class="confirm-btn" onclick="submitReservation()">Confirmar Reserva</button>
+  </section>
+
+  <div class="modal-overlay" id="mexModal" aria-hidden="true">
+    <div class="modal-window" role="dialog" aria-modal="true" aria-labelledby="mexModalTitle">
+      <button class="modal-close" id="closeMexModal" aria-label="Cerrar">×</button>
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow accent">Contenido Mexicano</p>
+          <h2 id="mexModalTitle">Menú y Sabores de México</h2>
+        </div>
+      </div>
+      <div class="modal-body">
+        <p>Descubre el sabor de nuestra cocina mexicana y visita nuestra sede principal en Surco.</p>
+        <div class="location-card">
+          <p class="location-title">Ubicación</p>
+          <p>Sede principal Surco<br>Av. Tomás Marsano 1499</p>
+          <p class="hours-title">Horario de atención</p>
+          <div class="hours-list">
+            <div><span>Lunes</span><span>16:00 - 22:00</span></div>
+            <div><span>Martes</span><span>16:00 - 23:00</span></div>
+            <div><span>Viernes</span><span>16:00 - 01:00</span></div>
+            <div><span>Sábado</span><span>14:00 - 01:00</span></div>
+            <div><span>Domingo</span><span>13:00 - 22:00</span></div>
+          </div>
+          <div class="happy-hour">Happy Hour Lunes - Viernes: 16:00 - 18:00</div>
+        </div>
+        <div class="mex-grid">
+          <article class="mex-card">
+            <h3>Tacos al Pastor</h3>
+            <p>Deliciosos tacos con piña, cebolla y salsa de chile morita.</p>
+          </article>
+          <article class="mex-card">
+            <h3>Enchiladas de Mole</h3>
+            <p>Enchiladas con mole poblano, crema y queso fundido.</p>
+          </article>
+          <article class="mex-card">
+            <h3>Guacamole del Chef</h3>
+            <p>Guacamole fresco con aguacate, cilantro y limón.</p>
+          </article>
+        </div>
+        <div class="chef-card">
+          <h3>Chef Ana García</h3>
+          <p>Especialista en cocina mexicana contemporánea con sabores auténticos.</p>
+        </div>
+        <div class="social-links">
+          <p>Síguenos en redes:</p>
+          <div>
+            <a href="#" target="_blank" rel="noreferrer">Instagram</a>
+            <a href="#" target="_blank" rel="noreferrer">TikTok</a>
+            <a href="#" target="_blank" rel="noreferrer">Facebook</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const openMexBtn = document.getElementById('openMexBtn');
+    const closeMexModal = document.getElementById('closeMexModal');
+    const mexModal = document.getElementById('mexModal');
+
+    function toggleMexModal(show) {
+      if (show) {
+        mexModal.classList.add('active');
+        mexModal.setAttribute('aria-hidden', 'false');
+      } else {
+        mexModal.classList.remove('active');
+        mexModal.setAttribute('aria-hidden', 'true');
+      }
+    }
+
+    openMexBtn.addEventListener('click', () => toggleMexModal(true));
+    closeMexModal.addEventListener('click', () => toggleMexModal(false));
+    mexModal.addEventListener('click', (event) => {
+      if (event.target === mexModal) {
+        toggleMexModal(false);
+      }
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && mexModal.classList.contains('active')) {
+        toggleMexModal(false);
+      }
+    });
+  </script>
+  <script src="reservas.js"></script>
+</body>
+</html>
